@@ -1,0 +1,147 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #f7f7f7;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+nav {
+  background-color: #2c3e50;
+  padding: 12px 16px;
+  border-radius: 6px;
+  color: #ffffff;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+h1, h2 {
+  color: #2c3e50;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dddddd;
+  margin: 20px 0;
+}
+
+header {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+header img {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2c3e50;
+}
+
+address {
+  font-style: normal;
+  color: #555555;
+}
+
+section, article {
+  background-color: #ffffff;
+  padding: 16px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+article img {
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+section ul img {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+fieldset {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 16px 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #2c3e50;
+  padding: 0 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 8px 6px;
+  vertical-align: top;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="datetime-local"],
+select,
+textarea {
+  width: 100%;
+  max-width: 350px;
+  padding: 6px 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+
+button[type="submit"] {
+  background-color: #2c3e50;
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button[type="submit"]:hover {
+  background-color: #1a252f;
+}
+
+footer {
+  text-align: center;
+  color: #666666;
+  margin-top: 10px;
+}
