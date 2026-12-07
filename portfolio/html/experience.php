@@ -10,7 +10,6 @@
 
 <body>
 
-  <!-- ===== Navigation Bar ===== -->
   <nav>
     <a href="../index.php">Home</a> |
     <a href="education.php">Education</a> |
@@ -22,7 +21,6 @@
 
   <h1>Work Experience</h1>
 
-  <!-- ===== Experience 1 ===== -->
   <article>
     <img src="../image/brainstation.png" alt="Brainstation logo" width="90" height="90">
     <h2>Brainstation</h2>
@@ -37,7 +35,6 @@
 
   <hr>
 
-  <!-- ===== Experience 2 ===== -->
   <article>
     <img src="../image/Purnota.png" alt="Purnota Foundation logo" width="90" height="90">
     <h2>Purnota Foundation</h2>
@@ -52,7 +49,6 @@
 
   <hr>
 
-  <!-- ===== Experience 3 ===== -->
   <article>
     <img src="../image/EMUNGA.png" alt="EMUNGA logo" width="90" height="90">
     <h2>EMUNGA</h2>

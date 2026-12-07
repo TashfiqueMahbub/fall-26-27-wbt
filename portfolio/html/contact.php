@@ -10,7 +10,6 @@
 
 <body>
 
-  <!-- ===== Navigation Bar ===== -->
   <nav>
     <a href="../index.php">Home</a> |
     <a href="education.php">Education</a> |

@@ -10,7 +10,6 @@
 
 <body>
 
-  <!-- ===== Navigation Bar ===== -->
   <nav>
     <a href="../index.php">Home</a> |
     <a href="experience.php">Experience</a> |
@@ -22,7 +21,6 @@
 
   <h1>Education</h1>
 
-  <!-- ===== Education 1 ===== -->
   <article>
     <img src="../image/AIUBLogo.png" alt="American International University-Bangladesh logo" width="90" height="90">
     <h2>American International University-Bangladesh (AIUB)</h2>
@@ -39,7 +37,6 @@
 
   <hr>
 
-  <!-- ===== Education 2 ===== -->
   <article>
     <img src="../image/BAFSD.png" alt="BAF Shaheen College Dhaka logo" width="90" height="90">
     <h2>BAF Shaheen College Dhaka</h2>
@@ -54,7 +51,6 @@
 
   <hr>
 
-  <!-- ===== Education 3 ===== -->
   <article>
     <img src="../image/ACPS.png" alt="Adamjee Cantonment Public School and College logo" width="90" height="90">
     <h2>Adamjee Cantonment Public School and College</h2>

@@ -10,7 +10,6 @@
 
 <body>
 
-  <!-- ===== Navigation Bar (same on every page) ===== -->
   <nav>
     <a href="html/education.php">Education</a> |
     <a href="html/experience.php">Experience</a> |
@@ -20,7 +19,6 @@
 
   <hr>
 
-  <!-- ===== Profile Header ===== -->
   <header>
     <img src="image/Jaami.jpg" alt="Profile photo of Tashfique Mahbub Jaami" width="180" height="180">
     <h1>Tashfique Mahbub Jaami</h1>
@@ -32,7 +30,6 @@
 
   <hr>
 
-  <!-- ===== Bio ===== -->
   <section>
     <h2>About Me</h2>
     <p>
@@ -44,7 +41,6 @@
 
   <hr>
 
-  <!-- ===== Social Links ===== -->
   <section>
     <h2>Connect With Me</h2>
     <ul>

@@ -10,7 +10,6 @@
 
 <body>
 
-  <!-- ===== Navigation Bar ===== -->
   <nav>
     <a href="../index.php">Home</a> |
     <a href="education.php">Education</a> |
@@ -22,7 +21,6 @@
 
   <h1>Projects</h1>
 
-  <!-- ===== Project 1 ===== -->
   <article>
     <img src="../image/couriermanagement.png" alt="Courier Management System screenshot" width="150" height="150">
     <h2>Courier Management System</h2>
@@ -40,7 +38,6 @@
 
   <hr>
 
-  <!-- ===== Project 2 ===== -->
   <article>
     <img src="../image/portfoliom.png" alt="Portfolio Website screenshot" width="250" height="150">
     <h2>Portfolio Website</h2>
@@ -56,7 +53,6 @@
 
   <hr>
 
-  <!-- ===== Project 3 ===== -->
   <article>
     <img src="../image/api.png" alt="Expense Tracker API screenshot" width="250" height="150">
     <h2>Expense Tracker API</h2>
